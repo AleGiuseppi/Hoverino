@@ -36,10 +36,13 @@
 | M2 screw with nylon standoff | 4 | Power-delivery module on the shield; thick double-sided tape also does |
 | Screw for the blower | 2 | The holes in the wall are 4.5 mm (M4). Choose the length on the lugs of the blower. |
 
-## Optional: camera
+## Hoverino Q: camera and board
+
+Only for Hoverino Q, the version with the camera (see [`README.md`](README.md)).
 
 | Item | Qty | Notes |
 |---|---|---|
-| USB camera InnoMaker U20CAM-9281M | 1 | Mono, global shutter, board of 32 × 32 mm. |
+| Arduino UNO Q | 1 | **In place of** the Arduino Uno R3: it processes the images of the camera on board. Same form factor as the Uno. |
+| USB camera InnoMaker U20CAM-9281M | 1 | Mono, global shutter, board of 32 × 32 mm. It plugs into the USB-C port of the UNO Q: check which adapter its cable needs. |
 | M2 × 6 or M2 × 8 screw | 4 | They cut their thread in the printed standoffs. |
 | Cable tie | 2 | For the USB cable, on the back of the stand. |

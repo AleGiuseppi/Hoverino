@@ -13,6 +13,15 @@ A table-tennis ball floats in a vertical acrylic tube, 50 cm long, on the air of
 
 **Status.** The control works on a first prototype. The printed parts are a new design, drawn around the same components, and **have not been printed yet**.
 
+## Hoverino and Hoverino Q
+
+The parts here build two versions of the same levitator:
+
+- **Hoverino.** Base, blower, tube and plug, with an Arduino Uno R3: PID control, sensor faults, the digital twin on the PC.
+- **Hoverino Q.** Hoverino plus the camera stand, with a global-shutter camera (InnoMaker U20CAM-9281M) that looks at the tube, and an **Arduino UNO Q in place of the Uno R3**: the UNO Q processes the images of the camera on board. It is the version for visual servoing and data-driven control, and the one named on the socket of the base.
+
+The UNO Q has the form factor of the Uno, so it goes in the same place on the base. The firmware in [`software/firmware/`](../software/firmware/) is written for the Uno R3; the version for the UNO Q is not published yet.
+
 ## How it is made
 
 - **Base.** One printed piece holds everything. Along its long side: the motor driver, the house of the blower with the socket of the tube on top, the Arduino with its screw shield, and the panel, tilted towards whoever uses it.
@@ -22,9 +31,9 @@ A table-tennis ball floats in a vertical acrylic tube, 50 cm long, on the air of
 - **Paddle.** It slides through the plug, in front of the sensor: it is the sensor fault of the demos.
 - **Panel.** A display, a knob and two buttons: Hoverino runs its demos without a PC.
 - **Power.** One USB-C charger. A power-delivery module gives 20 V for the blower, and a small regulator makes 9 V for the Arduino.
-- **Camera (optional).** A stand for a small USB camera that looks at the tube. It sits on a rod that goes under the base, on either side.
+- **Camera (Hoverino Q).** A stand for the global-shutter USB camera that looks at the tube. It sits on a rod that goes under the base, on either side.
 
-| From behind | With the camera stand |
+| From behind | Hoverino Q, with the camera stand |
 |---|---|
 | ![Render of the base from behind, with the motor driver and the wires along the rear edge](renders/hoverino_rear.jpg) | ![Render of Hoverino with the camera stand behind the tube](renders/hoverino_camera.jpg) |
 

@@ -8,7 +8,7 @@
 | `hoverino_tube_plug.stl` | Plug of the tube, which carries the distance sensor | 55 × 55 × 32.6 | Upside down, lid on the bed |
 | `hoverino_paddle.stl` | Paddle that blinds the sensor | 26 × 94 × 4 | Flat, **in black PLA** |
 | `hoverino_cable_clip.stl` | Clip that holds the sensor cable on the tube | 41 × 57 × 6 | Lying; print three or four |
-| `hoverino_camera_stand.stl` | Camera stand (optional) | 80 × 100 × 374 | Standing, with a brim |
+| `hoverino_camera_stand.stl` | Camera stand (Hoverino Q only) | 80 × 100 × 374 | Standing, with a brim |
 | `hoverino_camera_rod.stl` | Rod of the camera stand, first part | 185 long | Flat |
 | `hoverino_camera_rod_extension.stl` | Rod of the camera stand, second part | 105 long | Flat |
 
@@ -21,7 +21,8 @@
 
 ## Notes on the parts
 
-- **Base.** «Hoverino Q» and «made in AI-CO @ DIAG» stand out on the socket of the tube.
+- **Base.** «Hoverino Q» and «made in AI-CO @ DIAG» stand out on the socket of the tube. The base is the same for Hoverino and Hoverino Q, the version with the camera and the Arduino UNO Q (see [`../README.md`](../README.md)).
+- **Hoverino Q only.** The camera stand and the two parts of its rod.
 - **Socket and plug.** Both have a bore of 51 mm for a tube of about 50 mm.
 - **Tube plug.** It takes the VL53L0X board, screwed across the beam of the lid, or an HC-SR04 ultrasonic module, laid along it with its two transducers through the lid. The firmware reads the VL53L0X only.
 - **Cable clip.** It snaps onto the tube from the side and holds a flat cable of four wires. Its inner diameter is 49.8 mm: it follows the outer diameter of the tube, so measure the tube first.
