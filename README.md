@@ -28,4 +28,6 @@ The repository is still a work in progress (especially regarding its documentati
 
 ## Acknowledgements
 
+This work was partially funded and supported by [Automation Intelligence and Control](https://www.ai-co.eu) (AI-CO), a startup of Sapienza University of Rome.
+
 A first prototype of the levitator was built by Matteo Proietti for his bachelor's thesis at Sapienza University of Rome (academic year 2025/2026). Hoverino does not share any code or printed part with that work and was instead designed from scratch to give priority to teaching and the camera-based applications. 
