@@ -10,6 +10,8 @@ It is one of the [SysteMINI](https://github.com/AleGiuseppi/SysteMINI), the smal
 
 Note that this repository contains optional components to build Hoverino Q, a variant that includes a global shutter camera used to demonstrate camera-based visual servoing control and advanced data-driven intelligent control systems. This version requires an Arduino UNO Q for on-board image processing.
 
+The repository is still a work in progress (especially regarding its documentation that was automatically generated) but with some awareness it can already be used to build your own Hoverino. Do not hesitate to contact me directly by email if you have any doubts.
+
 | Folder | What it is |
 |---|---|
 | [`hardware/`](hardware/) | How Hoverino is built: description, bill of materials, parts to print, renders, wiring. |
