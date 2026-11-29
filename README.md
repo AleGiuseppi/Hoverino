@@ -6,14 +6,14 @@ Hoverino is an air levitator: a table-tennis ball in a vertical tube, held up by
 
 It is used in class to show PID control on a real plant: the effect of each term, sensor faults, and the comparison with a digital twin running on the PC.
 
-It is one of the [SysteMINI](https://github.com/AleGiuseppi/SysteMINI), the small control systems of the course «Automazione» at Sapienza University of Rome.
+It is one of the [SysteMINI](https://github.com/AleGiuseppi/SysteMINI), the small control systems that I use for the course «Automazione» at Sapienza University of Rome.
+
+Note that this repository contains optional components to build Hoverino Q, a variant that includes a global shutter camera used to demonstrate camera-based visual servoing control and advanced data-driven intelligent control systems. This version requires an Arduino UNO Q for on-board image processing.
 
 | Folder | What it is |
 |---|---|
 | [`hardware/`](hardware/) | How Hoverino is built: description, bill of materials, parts to print, renders, wiring. |
 | [`software/`](software/) | The firmware for the board and the PC program with the digital twin. |
-
-**Status.** The on-board PID holds the ball on the first prototype. The printed parts published here are a new design and have not been printed yet.
 
 <br clear="right">
 
@@ -26,4 +26,4 @@ It is one of the [SysteMINI](https://github.com/AleGiuseppi/SysteMINI), the smal
 
 ## Acknowledgements
 
-The first prototype of the levitator was built by Matteo Proietti for his bachelor's thesis at Sapienza University of Rome, «Progetto e realizzazione di una piattaforma di validazione di leggi di controllo basata su un levitatore ad aria» (academic year 2025/2026). The printed parts here were designed anew for this project.
+A first prototype of the levitator was built by Matteo Proietti for his bachelor's thesis at Sapienza University of Rome (academic year 2025/2026). Hoverino does not share any code or printed part with that work and was instead designed from scratch to give priority to teaching and the camera-based applications. 
