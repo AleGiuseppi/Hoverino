@@ -21,7 +21,8 @@
 
 ## Notes on the parts
 
-- **Base.** «Hoverino Q» and «made in AI-CO @ DIAG» stand out on the socket of the tube. The base is the same for Hoverino and Hoverino Q, the version with the camera and the Arduino UNO Q (see [`../README.md`](../README.md)).
+- **Text.** The name is cut 0.6 mm into the parts, to be filled with paint by hand: «Hoverino Q» and «made in AI-CO @ DIAG» on the socket of the tube, «HOVERINO Q» down the front of the post of the camera stand. Fill the letters with acrylic paint and a fine brush, a few at a time, and wipe the surface at once with a barely damp cloth.
+- **Base.** The base is the same for Hoverino and Hoverino Q, the version with the camera and the Arduino UNO Q (see [`../README.md`](../README.md)).
 - **Hoverino Q only.** The camera stand and the two parts of its rod.
 - **Socket and plug.** Both have a bore of 51 mm for a tube of about 50 mm.
 - **Tube plug.** It takes the VL53L0X board, screwed across the beam of the lid, or an HC-SR04 ultrasonic module, laid along it with its two transducers through the lid. The firmware reads the VL53L0X only.
@@ -35,3 +36,4 @@
 - The blower slides into its house and its screws meet the holes.
 - The two screws of the sensor meet the holes of its board (15 mm apart), and the window is in front of the sensor.
 - The ball still lifts with the new duct.
+- The small line of text on the socket comes out clean, and the wall behind it (1.5 mm) holds the tube.
