@@ -34,7 +34,8 @@
 | M3 nut | 12 | |
 | M2 × 6 screw | 2 | Distance sensor, on the tube plug |
 | M2 screw with nylon standoff | 4 | Power-delivery module on the shield; thick double-sided tape also does |
-| Screw for the blower | 2 | The holes in the wall are 4.5 mm (M4). Choose the length on the lugs of the blower. |
+| M4 × 40 screw | 2 | Blower: through the wall, the lugs of the blower (28 mm) and the front frame |
+| M4 nut | 2 | In the pockets on the front frame |
 
 ## Hoverino Q: camera and board
 

@@ -33,7 +33,8 @@
 ## To check on the first print
 
 - The tube goes into the socket and into the plug without forcing and without rocking.
-- The blower slides into its house and its screws meet the holes.
+- The blower slides into its house, and its two screws go through the wall, the lugs and the front frame.
+- The M4 nuts go into their pockets on the front frame and do not turn.
 - The two screws of the sensor meet the holes of its board (15 mm apart), and the window is in front of the sensor.
 - The ball still lifts with the new duct.
 - The small line of text on the socket comes out clean, and the wall behind it (1.5 mm) holds the tube.

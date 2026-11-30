@@ -25,7 +25,7 @@ The UNO Q has the form factor of the Uno, so it goes in the same place on the ba
 ## How it is made
 
 - **Base.** One printed piece holds everything. Along its long side: the motor driver, the house of the blower with the socket of the tube on top, the Arduino with its screw shield, and the panel, tilted towards whoever uses it.
-- **Blower.** It stands on its side inside its house, screwed to a wall, with the outlet looking up into a short duct that ends in the socket of the tube.
+- **Blower.** It stands on its side inside its house, between two walls, held by two screws that go through both, with the outlet looking up into a short duct that ends in the socket of the tube.
 - **Tube.** It is pushed into the socket. A disc of wire mesh lies at the bottom of the socket, under the tube: the ball rests on it.
 - **Tube plug.** A cap over the top of the tube. It carries the distance sensor, which looks down the tube, and it is open at the sides to let the air out.
 - **Paddle.** It slides through the plug, in front of the sensor: it is the sensor fault of the demos.
@@ -37,7 +37,7 @@ The UNO Q has the form factor of the Uno, so it goes in the same place on the ba
 |---|---|
 | ![Render of the base from behind, with the motor driver and the wires along the rear edge](renders/hoverino_rear.jpg) | ![Render of Hoverino with the camera stand behind the tube](renders/hoverino_camera.jpg) |
 
-The pictures are renders. The printed parts are the ones in [`stl/`](stl/); the blower, the boards and the wires are simplified stand-ins.
+The pictures are renders. The printed parts are the ones in [`stl/`](stl/); the blower, the boards and the wires are simplified stand-ins. The renders were made before the two screw holes of the blower were added to the front frame, so they do not show them.
 
 ## Wiring
 
@@ -61,9 +61,9 @@ The pictures are renders. The printed parts are the ones in [`stl/`](stl/); the 
 
 1. **Arduino nuts.** Turn the base upside down, drop four M3 nuts into the wells under it and close each well with a piece of tape.
 2. **L298N nuts.** Put four M3 nuts in the pockets on the inner face of the blower wall. Once the blower is in they cannot be reached, but they stay closed in there.
-3. **Blower.** Slide it in from the long side where the USB port of the Arduino will be, between the wall and the front frame, and screw it to the wall. Pass its wires over the wall, through the notch at the top.
+3. **Blower.** Slide it in from the long side where the USB port of the Arduino will be, between the wall and the front frame. Push the two M4 screws in from the back of the wall, through the lugs of the blower and the front frame, and hold each nut in its pocket on the frame while you tighten. Stop when the blower no longer moves: the frame bends if you go on. Pass the wires of the blower over the wall, through the notch at the top.
 4. **L298N.** Screw it on the outer face of the wall, with the supply terminal and the pin header towards the rear edge of the base. OUT1 and OUT2 are then on top, next to the wires of the blower.
-5. **Arduino, shield, panel.** Screw the Arduino from above and the panel on its tilted support. The power-delivery module and the 9 V regulator go on the perforated part of the shield.
+5. **Arduino, shield, panel.** After the blower: with the Arduino in place, the lower nut of the blower is hard to reach. Screw the Arduino from above and the panel on its tilted support. The power-delivery module and the 9 V regulator go on the perforated part of the shield.
 6. **Tube.** Lay the mesh in the socket, push the tube in, drop the ball in.
 7. **Plug.** Screw the sensor on the plug and push the plug onto the tube. Bring the cable down the tube with the clips, away from the air intake of the blower.
 
