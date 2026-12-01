@@ -37,7 +37,7 @@ The UNO Q has the form factor of the Uno, so it goes in the same place on the ba
 |---|---|
 | ![Render of the base from behind, with the motor driver and the wires along the rear edge](renders/hoverino_rear.jpg) | ![Render of Hoverino with the camera stand behind the tube](renders/hoverino_camera.jpg) |
 
-The pictures are renders. The printed parts are the ones in [`stl/`](stl/); the blower, the boards and the wires are simplified stand-ins. The renders were made before the two screw holes of the blower were added to the front frame, so they do not show them.
+The pictures are renders. The printed parts are the ones in [`stl/`](stl/); the blower, the boards and the wires are simplified stand-ins. The renders were made before the two screw holes of the blower were added to the front frame and before the base was narrowed from 80 to 76 mm, so they do not show either.
 
 ## Wiring
 
