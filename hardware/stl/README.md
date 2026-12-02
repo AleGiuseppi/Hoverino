@@ -1,6 +1,6 @@
 # Hoverino: parts to print
 
-**These parts have not been printed yet.** They are drawn around the measures of the components in the [bill of materials](../bill-of-materials.md).
+**These parts have not been printed yet, except the camera stand.** They are drawn around the measures of the components in the [bill of materials](../bill-of-materials.md).
 
 | File | Part | Size (mm) | How it prints |
 |---|---|---|---|
@@ -28,7 +28,7 @@
 - **Tube plug.** It takes the VL53L0X board, screwed across the beam of the lid, or an HC-SR04 ultrasonic module, laid along it with its two transducers through the lid. The firmware reads the VL53L0X only.
 - **Cable clip.** It snaps onto the tube from the side and holds a flat cable of four wires. Its inner diameter is 49.8 mm: it follows the outer diameter of the tube, so measure the tube first.
 - **Camera rod.** The two parts join with a dovetail. The rod goes under the base, in a channel with a pocket at each end, so the stand can go on either side.
-- **Camera stand.** For the InnoMaker U20CAM-9281M. It sits on the teeth of the rod: lift it and set it down again to change the distance from the tube, in steps of 5 mm.
+- **Camera stand.** For the InnoMaker U20CAM-9281M. It rests on the table, astride the rod, and the ridges of the rod stop it sliding: lift it and set it down again to change the distance from the tube, in steps of 5 mm. The rod was redrawn after the first print of the stand, whose foot rocked on the first rod; the new rod has not been printed yet.
 
 ## To check on the first print
 
