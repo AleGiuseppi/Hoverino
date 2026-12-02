@@ -11,8 +11,6 @@ A table-tennis ball floats in a vertical acrylic tube, 50 cm long, on the air of
 | [`renders/`](renders/) | Renders of the assembled prototype. |
 | [`wiring.pdf`](wiring.pdf) | The wiring diagram (below). |
 
-**Status.** The control works on a first prototype. The printed parts are a new design, drawn around the same components, and **have not been printed yet**, except the camera stand.
-
 ## Hoverino and Hoverino Q
 
 The parts here build two versions of the same levitator:
